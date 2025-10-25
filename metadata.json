@@ -1,0 +1,5 @@
+{
+  "name": "Syllabus to Calendar AI",
+  "description": "An intelligent application that uses AI to parse multiple syllabus PDF files and generates a downloadable Google Calendar (.ics) file for all important dates like classes, assignments, and exams.",
+  "requestFramePermissions": []
+}
